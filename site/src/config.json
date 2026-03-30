@@ -1,0 +1,37 @@
+{
+  "agent": {
+    "name": "",
+    "title": "Mortgage Loan Officer",
+    "photo": "",
+    "nmls": "",
+    "state": "",
+    "stateLicense": "",
+    "phone": "",
+    "email": ""
+  },
+  "company": {
+    "name": "",
+    "logo": "",
+    "nmls": ""
+  },
+  "hero": {
+    "headline": "Helping you afford your dream home.",
+    "subtitle": "Personalized mortgage solutions.",
+    "backgroundImage": "",
+    "ctaText": "Get Your Custom Rate"
+  },
+  "rates": [
+    { "product": "30-Year Fixed", "rate": "6.50%", "trend": "down" },
+    { "product": "15-Year Fixed", "rate": "5.75%", "trend": "flat" },
+    { "product": "FHA 30-Year", "rate": "6.25%", "trend": "down" },
+    { "product": "VA 30-Year", "rate": "6.25%", "trend": "down" },
+    { "product": "Jumbo 30-Year", "rate": "6.875%", "trend": "up" }
+  ],
+  "properties": [],
+  "testimonials": [],
+  "theme": {
+    "primary": "hsl(222.2, 47.4%, 11.2%)",
+    "secondary": "hsl(173, 80%, 40%)",
+    "borderRadius": "1.5rem"
+  }
+}
